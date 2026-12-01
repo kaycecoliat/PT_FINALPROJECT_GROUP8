@@ -85,56 +85,36 @@ PT_FINALPROJECT_GROUP8/
 <table>
   <tr>
     <td align="center" width="190">
-      <img src="docs/team/kayce.png" alt="Kayce" width="140"><br>
+      <img src="Team/kayce.png" alt="Kayce" width="140"><br>
       <b>Kayce</b><br>
-      <a href="https://github.com/USERNAME">GitHub Profile</a><br>
+      <a href="https://github.com/kayce-coliat">GitHub Profile</a><br>
       Project Leader &amp; Integration
     </td>
     <td align="center" width="190">
-      <img src="docs/team/anne-jeline.png" alt="Anne Jeline" width="140"><br>
+      <img src="Team/anne%20jeline.jpg" alt="Anne Jeline" width="140"><br>
       <b>Anne Jeline</b><br>
-      <a href="https://github.com/USERNAME">GitHub Profile</a><br>
-      Backend: Algorithms
+      <a href="https://github.com/dimaanoannejeline">GitHub Profile</a><br>
+      Frontend: Login Screen &amp; Look  
     </td>
     <td align="center" width="190">
-      <img src="docs/team/princess-nicole.png" alt="Princess Nicole" width="140"><br>
+      <img src="Team/princess%20nicole.jpg" alt="Princess Nicole" width="140"><br>
       <b>Princess Nicole</b><br>
-      <a href="https://github.com/USERNAME">GitHub Profile</a><br>
+      <a href="https://github.com/magoprincessnicole">GitHub Profile</a><br>
       Backend: Input &amp; Accounts
     </td>
     <td align="center" width="190">
-      <img src="docs/team/kenneth.png" alt="Kenneth" width="140"><br>
+      <img src="Team/kenneth.jpg" alt="Kenneth" width="140"><br>
       <b>Kenneth</b><br>
-      <a href="https://github.com/USERNAME">GitHub Profile</a><br>
-      Frontend: Login Screen &amp; Look
+      <a href="https://github.com/knnthaclan-cloud">GitHub Profile</a><br>
+       Backend: Algorithms
     </td>
     <td align="center" width="190">
-      <img src="docs/team/james-bryan.png" alt="James Bryan" width="140"><br>
+      <img src="Team/james%20bryan.png" alt="James Bryan" width="140"><br>
       <b>James Bryan</b><br>
-      <a href="https://github.com/USERNAME">GitHub Profile</a><br>
+      <a href="https://github.com/jamesbryandeguzman5-spec">GitHub Profile</a><br>
       Frontend: Simulator Screen
     </td>
   </tr>
 </table>
-
-### Who commits what
-
-Everyone commits to the same GitHub repository. To avoid conflicts, **each member owns
-specific files**. Only edit your own files; if you need a change in someone else's file,
-tell them in the group chat (or open an Issue).
-
-
-
-
-## Team
-
-| Role | Name | GitHub username |
-|---|---|---|
-| Project Manager / Fullstack Developer | Kayce Coliat | kayce-coliat |
-| Backend 1 | Kenneth Aclan | knnthaclan-cloud |
-| Backend 2 | Princess Nicole Mago | magoprincessnicole |
-| Frontend 1 | James Bryan De Guzman | jamesbryandeguzman5-spec |
-| Frontend 2 | Anne Jeline Dimaano | dimaanoannejeline |
-
 
 <p align="center">Made with 💖 by <b>FIVESTACK</b></p>
