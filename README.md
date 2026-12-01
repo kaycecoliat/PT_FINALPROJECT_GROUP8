@@ -85,7 +85,7 @@ PT_FINALPROJECT_GROUP8/
 <table>
   <tr>
     <td align="center" width="190">
-      <img src="Team/kayce.png" alt="Kayce" width="140"><br>
+      <img src="Team/kayce.png" alt="Kayce" width="85"><br>
       <b>Kayce</b><br>
       <a href="https://github.com/kayce-coliat">GitHub Profile</a><br>
       Project Leader &amp; Integration
@@ -109,7 +109,7 @@ PT_FINALPROJECT_GROUP8/
        Backend: Algorithms
     </td>
     <td align="center" width="190">
-      <img src="Team/james%20bryan.png" alt="James Bryan" width="140"><br>
+      <img src="Team/james-bryan.png" alt="James Bryan" width="70"><br>
       <b>James Bryan</b><br>
       <a href="https://github.com/jamesbryandeguzman5-spec">GitHub Profile</a><br>
       Frontend: Simulator Screen
