@@ -82,6 +82,7 @@ PT_FINALPROJECT_GROUP8/
 - [USER_GUIDE.md](docs/USER_GUIDE.md)
 - [TEST_REPORT.md](docs/TEST_REPORT.md) and [MANUAL_TESTS.md](docs/MANUAL_TESTS.md)
 
+## Team & Role
 <table>
   <tr>
     <td align="center" width="190">
