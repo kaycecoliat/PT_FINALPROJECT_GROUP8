@@ -60,6 +60,8 @@ PT_FINALPROJECT_GROUP8/
 │   ├── assets/               
 │       ├── login_bg.jpg             # backgroud image
 │       ├── title_font.otf           # title font
+├── Team/
+|   ├── pics.png                     # team picture
 ├──src/ 
     ├── backend.py                   # input validation + FCFS, SSFT, SCAN
     ├── frontend.py                  # tkinter user interface
